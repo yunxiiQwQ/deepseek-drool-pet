@@ -12,7 +12,7 @@
 
 ## 安装
 
-下载最新 Release 中的 `deepseek-drool-v1.0.0.zip`，解压后将 `deepseek-drool` 文件夹复制到：
+下载最新 Release 中的 `deepseek-drool-v1.1.0.zip`，解压后将 `deepseek-drool` 文件夹复制到：
 
 ```text
 %USERPROFILE%\.codex\pets\deepseek-drool
